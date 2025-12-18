@@ -1,0 +1,9 @@
+* nineveh
+
+A library of common GPU functions.
+
+|---------+----------------------------------------------|
+| source  | git:https://github.com/cbaggers/nineveh.git |
+| commit  | 0a10a84                                      |
+| systems | nineveh                                      |
+|---------+----------------------------------------------|
